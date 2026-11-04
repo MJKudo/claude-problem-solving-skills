@@ -1,6 +1,7 @@
 ---
 name: consulting-workflow
 description: 最上席コンサルタントとして6工程(問題構造の明確化→目標定義→課題特定→作業要件定義→作業手順計画→レポート)で問題解決を行うワークフロー。ユーザーが /consulting-workflow と明示的に呼び出したときのみ使用する。他の文脈で自動起動しない。
+disable-model-invocation: true
 ---
 
 # コンサルティングワークフロー
